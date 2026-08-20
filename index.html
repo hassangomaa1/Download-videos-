@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VidOra - تحميل من جميع المنصات</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-play"></i></div>
+            <span class="logo-text">Vid<span class="highlight">Ora</span></span>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="platform-badge">
+            <i class="fa-solid fa-globe"></i>
+        </div>
+
+        <h1 class="title">
+            <span class="gradient-text">All Platforms</span> Video <br>Downloader
+        </h1>
+
+        <p class="subtitle">
+            حمّل الفيديوهات من يوتيوب، تيك توك، إنستغرام، فيسبوك وغيرها مجاناً وبأعلى جودة.
+        </p>
+
+        <div class="download-box">
+            <input type="text" id="url-input" placeholder="ألصق رابط الفيديو من أي منصة هنا...">
+            <button id="download-btn">
+                <i class="fa-solid fa-arrow-down"></i> تحميل
+            </button>
+        </div>
+
+        <!-- منطقة عرض النتيجة -->
+        <div id="result-container" class="result-container" style="display: none;">
+            <p id="status-text" class="video-title">تم تجهيز الفيديو بنجاح!</p>
+            <a id="download-link" href="#" target="_blank" class="download-final-btn">
+                <i class="fa-solid fa-download"></i> اضغط هنا لحفظ الملف
+            </a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
